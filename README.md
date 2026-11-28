@@ -1,1 +1,0 @@
-# odoo-hr-implementation
